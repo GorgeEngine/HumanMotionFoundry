@@ -1,6 +1,7 @@
-# Human Motion Foundry (HMF)
-
-**A modular, data-driven humanoid animation framework built around motion matching.**
+<h1 align="center">Human Motion Foundry (HMF)</h1>
+<p align="center">
+  <b>A modular, data-driven humanoid animation framework built around motion matching.</b>
+</p>
 
 Human Motion Foundry (HMF) is an ongoing project focused on developing a flexible motion-matching system for natural, responsive, and continuous character movement.
 
