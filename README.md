@@ -23,10 +23,6 @@ HMF aims to bring together the complete motion-matching workflow, from animation
 - Reproducible offline processing and validation.
 - Extensible architecture designed with runtime performance in mind.
 
-### Technology
-
-Blender 5.1.1 · Python · NumPy · JSON · NPZ
-
 ### Development Status
 
 HMF is actively under development. The offline animation processing and feature extraction pipeline is implemented, while motion database development and runtime motion-matching integration remain ongoing.
