@@ -1,0 +1,15 @@
+{
+  "id": "32_walk_to_strafe_left",
+  "number": 32,
+  "title": "Forward walk to left strafe",
+  "prompt": "A person initially walks forward while facing forward. The person gradually transitions into sideways movement towards their left without turning their chest or upper body away from the original facing direction. The transition involves natural foot repositioning, hip movement and balanced weight transfer.",
+  "model": "Kimodo-SOMA-RP-v1.2",
+  "resolved_model": "kimodo-soma-rp-v1.2",
+  "duration_seconds": 5.0,
+  "fps": 30.0,
+  "frames": 150,
+  "seed": 132,
+  "diffusion_steps": 150,
+  "post_processing": true,
+  "multi_prompt": false
+}

@@ -1,0 +1,15 @@
+{
+  "id": "01_idle_neutral",
+  "number": 1,
+  "title": "Neutral standing idle",
+  "prompt": "A person stands in a comfortable neutral standing position, maintaining a relaxed posture with subtle natural breathing, gentle body movement and small unconscious postural adjustments. The person remains in approximately the same position throughout the animation, with both feet naturally grounded.",
+  "model": "Kimodo-SOMA-RP-v1.2",
+  "resolved_model": "kimodo-soma-rp-v1.2",
+  "duration_seconds": 5.0,
+  "fps": 30.0,
+  "frames": 150,
+  "seed": 101,
+  "diffusion_steps": 150,
+  "post_processing": true,
+  "multi_prompt": false
+}

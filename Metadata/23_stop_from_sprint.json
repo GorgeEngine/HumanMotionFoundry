@@ -1,0 +1,15 @@
+{
+  "id": "23_stop_from_sprint",
+  "number": 23,
+  "title": "Sprint to complete stop",
+  "prompt": "A person performs a fast forward sprint before executing a controlled but powerful deceleration. The person uses several natural braking steps, shifts their body weight appropriately and gradually comes to a complete stop in a stable standing posture. The movement demonstrates realistic momentum reduction, foot placement and balance recovery.",
+  "model": "Kimodo-SOMA-RP-v1.2",
+  "resolved_model": "kimodo-soma-rp-v1.2",
+  "duration_seconds": 6.0,
+  "fps": 30.0,
+  "frames": 180,
+  "seed": 123,
+  "diffusion_steps": 150,
+  "post_processing": true,
+  "multi_prompt": false
+}

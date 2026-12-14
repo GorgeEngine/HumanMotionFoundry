@@ -1,0 +1,15 @@
+{
+  "id": "11_jog_backward",
+  "number": 11,
+  "title": "Backward jog",
+  "prompt": "A person jogs backward while keeping their chest and upper body facing forward. The movement consists of short, quick and controlled backward running steps with natural arm movement, realistic weight transfer and a stable upright posture.",
+  "model": "Kimodo-SOMA-RP-v1.2",
+  "resolved_model": "kimodo-soma-rp-v1.2",
+  "duration_seconds": 5.0,
+  "fps": 30.0,
+  "frames": 150,
+  "seed": 111,
+  "diffusion_steps": 150,
+  "post_processing": true,
+  "multi_prompt": false
+}

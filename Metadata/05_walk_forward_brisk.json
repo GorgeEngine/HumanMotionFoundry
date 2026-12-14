@@ -1,0 +1,15 @@
+{
+  "id": "05_walk_forward_brisk",
+  "number": 5,
+  "title": "Brisk forward walk",
+  "prompt": "A person walks forward at a brisk, purposeful pace with moderately long strides and a naturally increased walking cadence. The movement is continuous and consistent, with realistic alternating foot contacts, natural arm swing and balanced body movement.",
+  "model": "Kimodo-SOMA-RP-v1.2",
+  "resolved_model": "kimodo-soma-rp-v1.2",
+  "duration_seconds": 5.0,
+  "fps": 30.0,
+  "frames": 150,
+  "seed": 105,
+  "diffusion_steps": 150,
+  "post_processing": true,
+  "multi_prompt": false
+}

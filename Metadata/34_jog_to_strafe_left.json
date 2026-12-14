@@ -1,0 +1,42 @@
+{
+  "id": "34_jog_to_strafe_left",
+  "number": 34,
+  "title": "Forward jog to left strafe",
+  "source": "derived_by_mirroring_sequence_35",
+  "source_sequence": 35,
+  "source_files": {
+    "npz": "35_jog_to_strafe_right.npz",
+    "raw_bvh": "35_jog_to_strafe_right.bvh",
+    "rootfixed_bvh": "35_jog_to_strafe_right_rootfixed.bvh"
+  },
+  "transform": {
+    "type": "sagittal_mirror",
+    "reflection_matrix": [
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "reflection_axis": "X",
+    "swap_left_right_joint_channels": true,
+    "rotation_matrix_rule": "R_mirrored = M @ R_source_swapped @ M",
+    "root_heading_rule": "[cos(theta), sin(theta)] -> [cos(theta), -sin(theta)]",
+    "foot_contact_rule": "swap left and right foot-contact groups"
+  },
+  "fps": 30.0,
+  "frames": 150,
+  "duration_seconds": 4.966666666666667,
+  "model_generated": false,
+  "notes": "This is a geometric mirror of the successful sequence 35. The original 35-degree/seed/diffusion metadata is intentionally not copied as this file was derived by deterministic transformation, not regeneration."
+}

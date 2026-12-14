@@ -1,0 +1,15 @@
+{
+  "id": "20_start_idle_to_sprint",
+  "number": 20,
+  "title": "Idle to sprint",
+  "prompt": "A person initially stands still in a balanced athletic stance. The person suddenly initiates forward acceleration, progressively increasing stride length and running speed before transitioning into a powerful forward sprint. The movement includes realistic body lean, strong arm movement and natural acceleration.",
+  "model": "Kimodo-SOMA-RP-v1.2",
+  "resolved_model": "kimodo-soma-rp-v1.2",
+  "duration_seconds": 5.0,
+  "fps": 30.0,
+  "frames": 150,
+  "seed": 120,
+  "diffusion_steps": 150,
+  "post_processing": true,
+  "multi_prompt": false
+}

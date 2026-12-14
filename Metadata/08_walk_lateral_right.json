@@ -1,0 +1,15 @@
+{
+  "id": "08_walk_lateral_right",
+  "number": 8,
+  "title": "Right lateral walk",
+  "prompt": "A person walks sideways towards their right using natural lateral steps while keeping their chest and upper body facing forward. The movement has realistic weight transfer between the legs, controlled foot placement and subtle hip movement. The person does not rotate their entire body towards the direction of travel.",
+  "model": "Kimodo-SOMA-RP-v1.2",
+  "resolved_model": "kimodo-soma-rp-v1.2",
+  "duration_seconds": 5.0,
+  "fps": 30.0,
+  "frames": 150,
+  "seed": 108,
+  "diffusion_steps": 150,
+  "post_processing": true,
+  "multi_prompt": false
+}

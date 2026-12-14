@@ -1,0 +1,15 @@
+{
+  "id": "22_stop_from_jog",
+  "number": 22,
+  "title": "Jog to complete stop",
+  "prompt": "A person jogs forward at a steady, comfortable pace before gradually decelerating. The person reduces their stride length, slows their running cadence and naturally transitions into a complete standing stop. The final posture is balanced and stable, with realistic braking mechanics and no artificial sliding.",
+  "model": "Kimodo-SOMA-RP-v1.2",
+  "resolved_model": "kimodo-soma-rp-v1.2",
+  "duration_seconds": 5.5,
+  "fps": 30.0,
+  "frames": 165,
+  "seed": 122,
+  "diffusion_steps": 150,
+  "post_processing": true,
+  "multi_prompt": false
+}

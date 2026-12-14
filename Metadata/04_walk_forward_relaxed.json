@@ -1,0 +1,17 @@
+{
+    "id": "04_walk_forward_relaxed",
+    "number": 4,
+    "title": "Relaxed forward walk",
+    "prompt": "A person walks forward naturally at a relaxed pace.",
+    "model": "Kimodo-SOMA-RP-v1.2",
+    "resolved_model": "kimodo-soma-rp-v1.2",
+    "duration_seconds": 5.0,
+    "fps": 30.0,
+    "frames": 150,
+    "seed": 42,
+    "diffusion_steps": 100,
+    "post_processing": null,
+    "multi_prompt": false,
+    "source": "original_kimodo_gen_cli",
+    "root_fixed": true
+}

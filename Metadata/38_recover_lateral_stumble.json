@@ -1,0 +1,15 @@
+{
+  "id": "38_recover_lateral_stumble",
+  "number": 38,
+  "title": "Lateral stumble and recovery",
+  "prompt": "A person stands or moves slowly before experiencing a small unexpected loss of balance towards their right. The person instinctively shifts their body weight, takes a corrective step and uses natural arm and torso movement to regain a stable balanced posture without falling.",
+  "model": "Kimodo-SOMA-RP-v1.2",
+  "resolved_model": "kimodo-soma-rp-v1.2",
+  "duration_seconds": 5.0,
+  "fps": 30.0,
+  "frames": 150,
+  "seed": 138,
+  "diffusion_steps": 150,
+  "post_processing": true,
+  "multi_prompt": false
+}

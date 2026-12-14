@@ -1,0 +1,15 @@
+{
+  "id": "36_jog_reversal_180",
+  "number": 36,
+  "title": "Moving 180-degree reversal",
+  "prompt": "A person jogs forward at a steady pace before performing a quick but controlled 180-degree directional reversal. The person plants a foot, rotates their hips and torso, redirects their momentum and accelerates into a jog in the opposite direction. The movement includes realistic pivot mechanics, balanced weight transfer and continuous natural motion.",
+  "model": "Kimodo-SOMA-RP-v1.2",
+  "resolved_model": "kimodo-soma-rp-v1.2",
+  "duration_seconds": 6.0,
+  "fps": 30.0,
+  "frames": 180,
+  "seed": 136,
+  "diffusion_steps": 150,
+  "post_processing": true,
+  "multi_prompt": false
+}

@@ -1,0 +1,15 @@
+{
+  "id": "26_turn_stationary_180_left",
+  "number": 26,
+  "title": "Stationary 180-degree left turn",
+  "prompt": "A person stands stationary and performs a natural 180-degree turn towards their left, rotating to face exactly the opposite direction. The person uses realistic foot pivoting, coordinated hip and torso rotation, natural weight transfer and balanced body mechanics before settling into a stable standing posture.",
+  "model": "Kimodo-SOMA-RP-v1.2",
+  "resolved_model": "kimodo-soma-rp-v1.2",
+  "duration_seconds": 4.5,
+  "fps": 30.0,
+  "frames": 135,
+  "seed": 126,
+  "diffusion_steps": 150,
+  "post_processing": true,
+  "multi_prompt": false
+}

@@ -1,0 +1,15 @@
+{
+  "id": "33_strafe_left_to_right",
+  "number": 33,
+  "title": "Left-to-right lateral reversal",
+  "prompt": "A person initially moves laterally towards their left using controlled sideways steps. The person smoothly reverses their lateral movement towards the right, shifting their body weight and changing foot placement naturally while maintaining the same forward-facing orientation.",
+  "model": "Kimodo-SOMA-RP-v1.2",
+  "resolved_model": "kimodo-soma-rp-v1.2",
+  "duration_seconds": 5.0,
+  "fps": 30.0,
+  "frames": 150,
+  "seed": 133,
+  "diffusion_steps": 150,
+  "post_processing": true,
+  "multi_prompt": false
+}

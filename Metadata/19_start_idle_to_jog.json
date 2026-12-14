@@ -1,0 +1,15 @@
+{
+  "id": "19_start_idle_to_jog",
+  "number": 19,
+  "title": "Idle to jog",
+  "prompt": "A person initially stands still in a relaxed neutral pose before gradually initiating forward jogging. The person shifts their weight, takes the first steps naturally and accelerates smoothly into a comfortable jogging rhythm. The movement finishes with continuous forward jogging.",
+  "model": "Kimodo-SOMA-RP-v1.2",
+  "resolved_model": "kimodo-soma-rp-v1.2",
+  "duration_seconds": 5.0,
+  "fps": 30.0,
+  "frames": 150,
+  "seed": 119,
+  "diffusion_steps": 150,
+  "post_processing": true,
+  "multi_prompt": false
+}

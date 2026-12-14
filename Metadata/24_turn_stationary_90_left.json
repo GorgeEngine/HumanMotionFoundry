@@ -1,0 +1,15 @@
+{
+  "id": "24_turn_stationary_90_left",
+  "number": 24,
+  "title": "Stationary 90-degree left turn",
+  "prompt": "A person stands stationary and performs a natural 90-degree turn towards their left. The movement involves realistic rotation through the feet, hips, torso and shoulders, with natural weight transfer and balanced foot placement. The person finishes facing the new direction.",
+  "model": "Kimodo-SOMA-RP-v1.2",
+  "resolved_model": "kimodo-soma-rp-v1.2",
+  "duration_seconds": 4.0,
+  "fps": 30.0,
+  "frames": 120,
+  "seed": 124,
+  "diffusion_steps": 150,
+  "post_processing": true,
+  "multi_prompt": false
+}

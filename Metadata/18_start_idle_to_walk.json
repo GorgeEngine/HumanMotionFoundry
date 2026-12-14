@@ -1,0 +1,15 @@
+{
+  "id": "18_start_idle_to_walk",
+  "number": 18,
+  "title": "Idle to walk",
+  "prompt": "A person initially stands completely still in a relaxed neutral pose. The person gradually initiates forward movement, shifts their body weight, takes the first step and smoothly transitions into a natural forward walk at a comfortable pace. The movement finishes with the person walking continuously.",
+  "model": "Kimodo-SOMA-RP-v1.2",
+  "resolved_model": "kimodo-soma-rp-v1.2",
+  "duration_seconds": 5.0,
+  "fps": 30.0,
+  "frames": 150,
+  "seed": 118,
+  "diffusion_steps": 150,
+  "post_processing": true,
+  "multi_prompt": false
+}

@@ -1,0 +1,15 @@
+{
+  "id": "37_recover_forward_stumble",
+  "number": 37,
+  "title": "Forward stumble and recovery",
+  "prompt": "A person walks forward naturally before experiencing a small unexpected forward loss of balance. The person instinctively takes one or two quick recovery steps, shifts their upper body and regains a stable upright standing posture without falling.",
+  "model": "Kimodo-SOMA-RP-v1.2",
+  "resolved_model": "kimodo-soma-rp-v1.2",
+  "duration_seconds": 5.0,
+  "fps": 30.0,
+  "frames": 150,
+  "seed": 137,
+  "diffusion_steps": 150,
+  "post_processing": true,
+  "multi_prompt": false
+}

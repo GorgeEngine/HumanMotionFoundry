@@ -1,0 +1,15 @@
+{
+  "id": "29_walk_turn_45_right",
+  "number": 29,
+  "title": "Walking 45-degree right turn",
+  "prompt": "A person walks forward naturally and gradually changes their direction towards the right through a smooth approximately 45-degree turn. The movement involves coordinated foot placement, hip rotation and upper-body reorientation while maintaining a continuous walking rhythm.",
+  "model": "Kimodo-SOMA-RP-v1.2",
+  "resolved_model": "kimodo-soma-rp-v1.2",
+  "duration_seconds": 5.0,
+  "fps": 30.0,
+  "frames": 150,
+  "seed": 129,
+  "diffusion_steps": 150,
+  "post_processing": true,
+  "multi_prompt": false
+}

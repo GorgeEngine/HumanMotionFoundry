@@ -1,0 +1,15 @@
+{
+  "id": "06_walk_backward",
+  "number": 6,
+  "title": "Backward walk",
+  "prompt": "A person walks backward naturally while maintaining their upper body and chest facing forward. The person takes controlled backward steps with realistic weight transfer, balanced posture and natural arm movement. The movement remains continuous and does not involve turning around.",
+  "model": "Kimodo-SOMA-RP-v1.2",
+  "resolved_model": "kimodo-soma-rp-v1.2",
+  "duration_seconds": 5.0,
+  "fps": 30.0,
+  "frames": 150,
+  "seed": 106,
+  "diffusion_steps": 150,
+  "post_processing": true,
+  "multi_prompt": false
+}

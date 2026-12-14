@@ -1,0 +1,15 @@
+{
+  "id": "10_jog_forward_fast",
+  "number": 10,
+  "title": "Fast forward jog",
+  "prompt": "A person jogs forward at a fast and energetic pace, using quicker steps, slightly longer strides and more pronounced arm movement. The person maintains a consistent running rhythm with realistic body mechanics and balanced forward momentum.",
+  "model": "Kimodo-SOMA-RP-v1.2",
+  "resolved_model": "kimodo-soma-rp-v1.2",
+  "duration_seconds": 5.0,
+  "fps": 30.0,
+  "frames": 150,
+  "seed": 110,
+  "diffusion_steps": 150,
+  "post_processing": true,
+  "multi_prompt": false
+}

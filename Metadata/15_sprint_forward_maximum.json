@@ -1,0 +1,15 @@
+{
+  "id": "15_sprint_forward_maximum",
+  "number": 15,
+  "title": "Maximum-speed sprint",
+  "prompt": "A person performs an intense maximum-speed sprint straight forward with rapid leg movement, powerful strides, strong arm pumping and a pronounced forward athletic posture. The person maintains high running intensity and realistic body mechanics throughout the movement.",
+  "model": "Kimodo-SOMA-RP-v1.2",
+  "resolved_model": "kimodo-soma-rp-v1.2",
+  "duration_seconds": 5.0,
+  "fps": 30.0,
+  "frames": 150,
+  "seed": 115,
+  "diffusion_steps": 150,
+  "post_processing": true,
+  "multi_prompt": false
+}

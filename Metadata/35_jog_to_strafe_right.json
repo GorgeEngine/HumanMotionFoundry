@@ -1,0 +1,15 @@
+{
+  "id": "35_jog_to_strafe_right",
+  "number": 35,
+  "title": "Forward jog to right strafe",
+  "prompt": "A person initially jogs forward at a moderate pace before transitioning into a rightward lateral jog. The person maintains their forward-facing orientation throughout the transition, using natural foot placement, controlled hip movement and coordinated arm motion.",
+  "model": "Kimodo-SOMA-RP-v1.2",
+  "resolved_model": "kimodo-soma-rp-v1.2",
+  "duration_seconds": 5.0,
+  "fps": 30.0,
+  "frames": 150,
+  "seed": 135,
+  "diffusion_steps": 150,
+  "post_processing": true,
+  "multi_prompt": false
+}

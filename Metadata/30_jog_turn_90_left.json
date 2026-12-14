@@ -1,0 +1,15 @@
+{
+  "id": "30_jog_turn_90_left",
+  "number": 30,
+  "title": "Jogging sharp 90-degree left turn",
+  "prompt": "A person jogs forward before performing a sharp approximately 90-degree turn towards their left. The person naturally plants a foot, shifts their body weight, rotates their hips and torso and redirects their momentum into the new direction. The person continues jogging after completing the turn.",
+  "model": "Kimodo-SOMA-RP-v1.2",
+  "resolved_model": "kimodo-soma-rp-v1.2",
+  "duration_seconds": 5.0,
+  "fps": 30.0,
+  "frames": 150,
+  "seed": 130,
+  "diffusion_steps": 150,
+  "post_processing": true,
+  "multi_prompt": false
+}

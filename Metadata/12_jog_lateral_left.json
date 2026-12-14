@@ -1,0 +1,15 @@
+{
+  "id": "12_jog_lateral_left",
+  "number": 12,
+  "title": "Left lateral jog",
+  "prompt": "A person jogs sideways towards their left while keeping their chest and upper body facing forward. The movement uses rhythmic lateral running steps, controlled weight transfer and coordinated arm movement. The person maintains their forward-facing orientation throughout.",
+  "model": "Kimodo-SOMA-RP-v1.2",
+  "resolved_model": "kimodo-soma-rp-v1.2",
+  "duration_seconds": 5.0,
+  "fps": 30.0,
+  "frames": 150,
+  "seed": 112,
+  "diffusion_steps": 150,
+  "post_processing": true,
+  "multi_prompt": false
+}

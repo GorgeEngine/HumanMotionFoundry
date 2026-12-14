@@ -1,0 +1,15 @@
+{
+  "id": "03_idle_upper_body",
+  "number": 3,
+  "title": "Idle with subtle upper-body movement",
+  "prompt": "A person stands comfortably and casually looks around, slowly turning their head and slightly adjusting their upper torso from side to side. The lower body remains relaxed and mostly stationary, with subtle natural breathing and postural adjustments.",
+  "model": "Kimodo-SOMA-RP-v1.2",
+  "resolved_model": "kimodo-soma-rp-v1.2",
+  "duration_seconds": 5.0,
+  "fps": 30.0,
+  "frames": 150,
+  "seed": 103,
+  "diffusion_steps": 150,
+  "post_processing": true,
+  "multi_prompt": false
+}

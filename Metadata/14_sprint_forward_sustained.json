@@ -1,0 +1,15 @@
+{
+  "id": "14_sprint_forward_sustained",
+  "number": 14,
+  "title": "Sustained forward sprint",
+  "prompt": "A person performs a sustained forward sprint at a fast athletic pace. The person uses powerful running strides, strong coordinated arm movements and a natural forward-leaning posture. The sprint maintains a relatively consistent speed throughout the animation without stopping or changing direction.",
+  "model": "Kimodo-SOMA-RP-v1.2",
+  "resolved_model": "kimodo-soma-rp-v1.2",
+  "duration_seconds": 5.0,
+  "fps": 30.0,
+  "frames": 150,
+  "seed": 114,
+  "diffusion_steps": 150,
+  "post_processing": true,
+  "multi_prompt": false
+}

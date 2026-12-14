@@ -1,0 +1,15 @@
+{
+  "id": "09_jog_forward_relaxed",
+  "number": 9,
+  "title": "Relaxed forward jog",
+  "prompt": "A person jogs forward at a comfortable, relaxed pace with a natural rhythmic running motion. The person maintains consistent forward movement with moderate stride length, gentle vertical body movement, coordinated arm swing and natural alternating foot contacts.",
+  "model": "Kimodo-SOMA-RP-v1.2",
+  "resolved_model": "kimodo-soma-rp-v1.2",
+  "duration_seconds": 5.0,
+  "fps": 30.0,
+  "frames": 150,
+  "seed": 109,
+  "diffusion_steps": 150,
+  "post_processing": true,
+  "multi_prompt": false
+}

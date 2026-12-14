@@ -1,0 +1,23 @@
+{
+  "id": "21_walk_to_stop",
+  "number": 21,
+  "title": "Walk to complete stop",
+  "prompt": "A person walks forward naturally at a relaxed, steady pace, gradually slowing down over the final part of the movement, coming to a complete stop and settling into a comfortable, balanced standing posture. The movement is fluid and natural, with realistic foot placement, weight transfer and body balance.",
+  "model": "Kimodo-SOMA-RP-v1.2",
+  "resolved_model": "kimodo-soma-rp-v1.2",
+  "duration_seconds": 10.0,
+  "fps": 30.0,
+  "frames": 300,
+  "seed": 43,
+  "diffusion_steps": 100,
+  "post_processing": null,
+  "multi_prompt": false,
+  "source": "original_kimodo_gen_cli",
+  "root_fixed": true,
+  "frame_time_seconds": 0.03333333333333333,
+  "frame_span_seconds": 9.966666666666667,
+  "metadata_audit_note": "Corrected during archive audit: NPZ and raw/corrected BVHs all contain 300 frames at 30 FPS. Nominal clip duration is 300/30 = 10.0 s; first-to-last sample span is 299/30 = 9.9667 s. Seed, diffusion steps and post-processing are retained from the prior sidecar and were not independently recoverable from NPZ/BVH bytes.",
+  "seed_verified": false,
+  "diffusion_steps_verified": false,
+  "post_processing_verified": false
+}

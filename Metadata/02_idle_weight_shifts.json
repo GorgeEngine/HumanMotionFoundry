@@ -1,0 +1,15 @@
+{
+  "id": "02_idle_weight_shifts",
+  "number": 2,
+  "title": "Idle with natural weight shifts",
+  "prompt": "A person stands relaxed and naturally shifts their body weight from the left leg to the right leg and back again. The movement involves subtle hip movement, small changes in knee flexion and natural upper-body adjustments. The feet remain mostly planted, with realistic balance and weight transfer.",
+  "model": "Kimodo-SOMA-RP-v1.2",
+  "resolved_model": "kimodo-soma-rp-v1.2",
+  "duration_seconds": 5.0,
+  "fps": 30.0,
+  "frames": 150,
+  "seed": 102,
+  "diffusion_steps": 150,
+  "post_processing": true,
+  "multi_prompt": false
+}

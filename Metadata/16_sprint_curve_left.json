@@ -1,0 +1,15 @@
+{
+  "id": "16_sprint_curve_left",
+  "number": 16,
+  "title": "Sprint along gradual left curve",
+  "prompt": "A person sprints forward while gradually following a broad curved path towards their left. The character naturally adjusts their body orientation, foot placement and lean to follow the curved running trajectory. The motion remains fluid and continuous without an abrupt pivot or sudden stop.",
+  "model": "Kimodo-SOMA-RP-v1.2",
+  "resolved_model": "kimodo-soma-rp-v1.2",
+  "duration_seconds": 6.0,
+  "fps": 30.0,
+  "frames": 180,
+  "seed": 116,
+  "diffusion_steps": 150,
+  "post_processing": true,
+  "multi_prompt": false
+}
